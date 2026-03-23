@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Depression</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<section class="hero">
+    <h1>😔 Depression</h1>
+
+    <p><b>What is Depression?</b><br>
+    Depression is a mental health disorder marked by persistent sadness, low motivation,
+    and loss of interest in daily activities.</p>
+
+    <p><b>Common Causes</b></p>
+    <ul style="text-align:left; width:70%; margin:auto;">
+        <li>Academic and career pressure</li>
+        <li>Emotional trauma or loss</li>
+        <li>Loneliness and isolation</li>
+        <li>Excessive social media comparison</li>
+        <li>Sleep deprivation</li>
+    </ul>
+
+    <p><b>Symptoms</b></p>
+    <ul style="text-align:left; width:70%; margin:auto;">
+        <li>Persistent sadness</li>
+        <li>Loss of interest</li>
+        <li>Fatigue</li>
+        <li>Negative thoughts</li>
+    </ul>
+
+    <p><b>Remedies & Self-Care</b></p>
+    <ul style="text-align:left; width:70%; margin:auto;">
+        <li>Regular physical activity</li>
+        <li>Mindfulness and meditation</li>
+        <li>Talking to friends or family</li>
+        <li>Professional counseling</li>
+    </ul>
+
+    <br>
+    <a href="../index.html">⬅ Back to Home</a>
+</section>
+
+</body>
+</html>

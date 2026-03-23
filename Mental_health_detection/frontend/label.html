@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Health Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-body">
+
+<div class="about-container">
+
+    <h1 class="about-title" id="labelTitle"></h1>
+    <h2 class="about-subtitle" id="labelScore"></h2>
+
+    <!-- FLEX CONTAINER -->
+    <div class="details-layout">
+
+        <!-- LEFT: TEXT CONTENT -->
+        <div class="details-text">
+
+            <h3>Recommendations</h3>
+            <ul class="about-list" id="recommendations"></ul>
+
+            <h3>Tips</h3>
+            <ul class="about-list" id="tips"></ul>
+
+            <h3>Suggestions</h3>
+            <ul class="about-list" id="suggestions"></ul>
+
+            <!-- Suggested for You (only high severity) -->
+            <ul class="about-list" id="doctorSuggestions"></ul>
+
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="window.history.back()">
+        ⬅ Back 
+    </button>
+    <button class="back-btn" onclick="goHome()">🏠 Home</button>
+     <button class="back-btn" onclick="goSymptoms()">🩺 Symptoms</button>
+</div>
+
+<script src="label.js"></script>
+<script>
+  function goHome() {
+    window.location.href = "index.html";
+  }
+</script>
+<script>
+  function goSymptoms() {
+    const params = new URLSearchParams(window.location.search);
+    const label = params.get("label");
+    window.location.href = `symptoms.html?label=${label}`;
+  }
+</script>
+
+
+</body>
+</html>

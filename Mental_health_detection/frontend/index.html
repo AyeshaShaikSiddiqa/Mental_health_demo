@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Detection of Mental Health Disorders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="marquee">
+        <span>
+            DETECTION OF MENTAL HEALTH DISORDERS 
+            &nbsp; • &nbsp; AWARENESS 
+            &nbsp; • &nbsp; EARLY CARE 
+            &nbsp; • &nbsp; AI BASED SYSTEM
+        </span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Project</a>
+        <a href="images.html">Images</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Your Mental Health Matters</h1>
+    <p>Enter your thoughts or social media post below for analysis</p>
+
+    <!-- TEXT AREA -->
+    <textarea id="userText" placeholder="Type your thoughts here..."></textarea>
+
+    <!-- CHECKBOX LABELS BELOW TEXTAREA -->
+    <div class="label-section">
+        <h3>Mental Health Conditions</h3>
+
+        <div class="label-grid">
+            <label><input type="checkbox" value="Depression"> Depression</label>
+            <label><input type="checkbox" value="Anxiety"> Anxiety</label>
+            <label><input type="checkbox" value="Stress"> Stress</label>
+            <label><input type="checkbox" value="Loneliness"> Loneliness</label>
+            <label><input type="checkbox" value="Insomnia"> Insomnia</label>
+            <label><input type="checkbox" value="Mood_Swings"> Mood Swings</label>
+            <label><input type="checkbox" value="Social_Withdrawal"> Social Withdrawal</label>
+            <label><input type="checkbox" value="Low_Self_Esteem"> Low Self-Esteem</label>
+            <label><input type="checkbox" value="Emotional_Instability"> Emotional Instability</label>
+            <label><input type="checkbox" value="Burnout"> Burnout</label>
+            <label><input type="checkbox" value="Hopelessness"> Hopelessness</label>
+            <label><input type="checkbox" value="Negative_Thoughts"> Negative_Thoughts</label>
+        </div>
+    </div>
+
+    <!-- ANALYZE BUTTON -->
+    <button class="analyze-btn" onclick="analyzeAndRedirect()">
+        Analyze Mental Health
+    </button>
+</section>
+
+<footer>
+    <p>Final Year Project | Mental Health Detection</p>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>
